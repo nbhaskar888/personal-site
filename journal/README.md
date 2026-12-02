@@ -2,7 +2,7 @@
 
 The journal section of the site. (Side quests is parked in `03_Pipeline/`; the build detects whether a `../sidequests/` folder exists and only then adds the second index and the nav link.) It is Plain HTML, one shared stylesheet, one small script, no build dependencies
 beyond Node for the index generator. It inherits the V8 design system (cream ground, Fraunces, Inter,
-Devanagari numerals in clay) but lives in its own folder, so `V8/` and `music/` are untouched.
+Devanagari numerals in clay) but lives in its own folder, so `V9/` is untouched.
 
 ## What's here
 
@@ -70,7 +70,12 @@ edited by this folder.
 
 ## Status
 
-Built 18 Nov 2026. Four essays are in as drafts (badge on). The five music pages are copied in as journal pages
-(`tribes-of-sound/`, `finding-the-artist/`, `taking-the-artist-into-the-world/`, `building-around-the-artist/`, `getting-the-work-to-people/`),
-each with a date line added (file last-modified) and its back link pointed at the journal; the old `music/`
-folder can be retired once this is live. Photographs to follow: Nolen Noir box, the Kolkata book, phuljharis, Moret-sur-Loing.
+Built 18 Nov 2026; last deployed 23 Nov 2026.
+
+**Posts 1 and 2 are published** (13 and 21 Nov). **Posts 3 and 4 are written and unlisted** — their pages exist at their URLs, dated 11 and 18 Dec in `entries.json`, carrying `noindex` and a Draft badge, and absent from the index, feed and both sitemaps. Publishing either is one deleted `"status": "unlisted"` line, a rebuild, and a Mode D upload.
+
+The five side-quest pieces stay in `entries.json` carrying `section: "sidequests"`, but the folder lives in `03_Pipeline/sidequests/`. `build.js` drops that whole section when the folder is not a sibling of `journal/` — that is what parks it, and why those five never reach the index or feed. Move the folder back and the section turns itself on.
+
+`/music` is gone: the five documents came in as journal pages and the folder was deleted from the repo. No redirects — the links were never shared.
+
+Every essay has a header photograph and one diagram; post 4 also carries the Art Mumbai collage and the Moret photograph. One lead image plus one diagram is the house rule, which closed the old “photographs to follow” list.
