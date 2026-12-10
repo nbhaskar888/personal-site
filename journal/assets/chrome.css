@@ -48,5 +48,10 @@ footer .jcredit { max-width: 980px; margin: 0 auto; font-family: var(--sans); fo
 footer .jcredit a { color: var(--chrome-muted); text-decoration: none; border-bottom: 1px solid var(--chrome-line); }
 @media (hover: hover) { footer .jcredit a:hover { color: var(--chrome-text); } }
 
+footer .jreply { max-width: 980px; margin: 4px auto 18px; font-family: var(--serif); font-size: 16px; color: var(--chrome-text); }
+footer .jreply a { color: var(--chrome-accent); text-decoration: none; border-bottom: none; }
+@media (hover: hover) { footer .jreply a:hover { border-bottom: 1px solid currentColor; } }
+@media (max-width: 599px) { footer .jreply { font-size: 15px; } }
+
 /* essays: footer.site centres its text; the sequence block stays left/right */
 .chrome-journal footer.site .jseq .t { font-size: 19px; }

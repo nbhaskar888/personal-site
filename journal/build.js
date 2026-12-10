@@ -252,6 +252,7 @@ function navBlocks(e) {
 
   const footer =
     `<nav class="jseq" aria-label="More entries">${seq}</nav>\n` +
+    `    <p class="jreply">If this sparked a thought, or an example I missed, find me on <a href="https://x.com/nbhaskar888">X</a> or <a href="https://www.instagram.com/nbhaskar888/">IG</a>.</p>\n` +
     `    <p class="jcredit">© ${year} Nishant Bhaskar · <a href="../../">nbhas.xyz</a> · <a href="../">Journal</a> · <a href="../feed.xml">RSS</a></p>`;
 
   return { header, footer };
