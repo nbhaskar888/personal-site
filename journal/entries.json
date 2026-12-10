@@ -52,7 +52,8 @@
       "series": "india-culture",
       "part": 1,
       "image": "who-gets-to-define-taste/header.jpg",
-      "image_alt": "An open copy of Wine, Beer and Spirits on a café table, a laptop behind it and a red takeaway coffee cup beside it"
+      "image_alt": "An open copy of Wine, Beer and Spirits on a café table, a laptop behind it and a red takeaway coffee cup beside it",
+      "updated": "2026-12-10"
     },
     {
       "slug": "recognition-is-not-value",
@@ -67,7 +68,8 @@
       "series": "india-culture",
       "part": 2,
       "image": "recognition-is-not-value/header.jpg",
-      "image_alt": "An opened gift box of Nolen Noir gur seen from above: a labelled bottle, a vial of soil and a carved wooden sondesh mould"
+      "image_alt": "An opened gift box of Nolen Noir gur seen from above: a labelled bottle, a vial of soil and a carved wooden sondesh mould",
+      "updated": "2026-12-10"
     },
     {
       "slug": "when-tradition-meets-the-market",
@@ -81,7 +83,8 @@
       "series": "india-culture",
       "part": 3,
       "image": "when-tradition-meets-the-market/header.jpg",
-      "image_alt": "A dim room at Edge City, Goa, lit red and purple, people seated on the floor"
+      "image_alt": "A dim room at Edge City, Goa, lit red and purple, people seated on the floor",
+      "updated": "2026-12-10"
     },
     {
       "slug": "who-builds-cultural-authority",
@@ -96,7 +99,8 @@
       "series": "india-culture",
       "part": 4,
       "image": "who-builds-cultural-authority/header.jpg",
-      "image_alt": "A large illuminated elephant sculpture outside Art Mumbai 2026"
+      "image_alt": "A large illuminated elephant sculpture outside Art Mumbai 2026",
+      "updated": "2026-12-10"
     },
     {
       "slug": "tribes-of-sound",

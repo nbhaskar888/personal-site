@@ -296,6 +296,16 @@ for (const e of posts) {
   h = h.replace(/(<p class="jdate"[^>]*>Nishant Bhaskar · )[^<]*(<\/p>)/, `$1${human}$2`);
   h = h.replace(/(<meta property="article:published_time" content=")[^"]*(")/, `$1${e.date}$2`);
   h = h.replace(/("datePublished":")[^"]*(")/, `$1${e.date}$2`);
+  // dateModified: only when entries.json carries `updated`, so a page never claims a revision it didn't have
+  if (e.updated) {
+    h = h.replace(/"dateModified":"[^"]*",?/, '');
+    h = h.replace(/("datePublished":"[^"]*")/, `$1,"dateModified":"${e.updated}"`);
+    if (/article:modified_time/.test(h))
+      h = h.replace(/(<meta property="article:modified_time" content=")[^"]*(")/, `$1${e.updated}$2`);
+    else
+      h = h.replace(/(<meta property="article:published_time" content="[^"]*">)/,
+                    `$1\n<meta property="article:modified_time" content="${e.updated}">`);
+  }
 
   const blocks = navBlocks(e);
   const a = fillMarkers(h, 'NAV', blocks.header);
